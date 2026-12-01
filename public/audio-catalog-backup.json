@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T13:54:34.807Z",
+  "generated_at": "2026-12-01T21:23:32.120Z",
   "works": [
+    {
+      "id": "923159db-8ec5-4c77-99c0-ff5c23471005",
+      "drive_file_id": "1wUrESP290NMELltqgu7gCw0cosV3ScOh",
+      "drive_url": "https://drive.google.com/file/d/1wUrESP290NMELltqgu7gCw0cosV3ScOh/view?usp=sharing",
+      "title": "Todas as Cartas e Poemas que Escrevi para Você - AudioBook",
+      "mime_type": "audio/mpeg",
+      "is_published": true,
+      "created_at": "2026-11-30T19:03:05.478322+00:00",
+      "updated_at": "2026-11-30T19:03:05.478322+00:00"
+    },
     {
       "id": "37ab9184-f932-4c84-bbf7-bcd5a9942282",
       "drive_file_id": "1SbK2f--vZd4bNngIcEmpYFRXkMZ8nYll",
